@@ -11,3 +11,4 @@ Caixa_Topo_ParteB - Segmento dividido em 2 partes, destinado a impressoras de me
 
 ![Base](https://github.com/marcelomaurin/dosador/blob/main/img/base.png?raw=true)
 
+![Parte Superior](https://github.com/marcelomaurin/dosador/blob/main/img/boxarduino.JPG?raw=true)
